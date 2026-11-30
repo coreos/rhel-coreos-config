@@ -30,12 +30,13 @@
   arches:
     - aarch64
 
-# Nvidia does not include the RT kernel
+# Nvidia and COCL do not include the RT kernel
 # Replacing Kernel tests also fail because a kernel override already exists.
 # Skip all kernel tests.
 - pattern: "*kernel*"
   streams:
     - rhel-10.2-ocp4nv
+    - rhel-10.2-cocl
   arches:
     - aarch64
     - x86_64
@@ -46,7 +47,14 @@
     - c10s
     - rhel-10.2
     - rhel-10.2-ocp4nv
+    - rhel-10.2-cocl
   snooze: 2026-12-31
+
+- pattern: ext.config.shared.content-origins
+  tracker: https://redhat.atlassian.net/browse/COS-4940
+  streams:
+    - rhel-10.2-cocl
+  snooze: 2027-02-28
 
 - pattern: "*rootfs-free-space"
   tracker: https://github.com/coreos/rhel-coreos-config/issues/399
