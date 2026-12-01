@@ -46,10 +46,10 @@
       "evra": "2.6.0-2.el9.x86_64"
     },
     "audit": {
-      "evra": "3.1.5-9.el9.x86_64"
+      "evra": "3.1.5-10.el9.x86_64"
     },
     "audit-libs": {
-      "evra": "3.1.5-9.el9.x86_64"
+      "evra": "3.1.5-10.el9.x86_64"
     },
     "authselect": {
       "evra": "1.2.7-1.el9.x86_64"
@@ -85,7 +85,7 @@
       "evra": "2.35.2-72.el9.x86_64"
     },
     "bootc": {
-      "evra": "1.17.1-1.el9.x86_64"
+      "evra": "1.17.5-1.el9.x86_64"
     },
     "bootupd": {
       "evra": "0.2.35-2.el9.x86_64"
@@ -214,13 +214,13 @@
       "evra": "20260714-1.git65b74f7.el9.noarch"
     },
     "cryptsetup": {
-      "evra": "2.8.6-2.el9.x86_64"
+      "evra": "2.8.8-1.el9.x86_64"
     },
     "cryptsetup-libs": {
-      "evra": "2.8.6-2.el9.x86_64"
+      "evra": "2.8.8-1.el9.x86_64"
     },
     "curl": {
-      "evra": "7.76.1-44.el9.x86_64"
+      "evra": "7.76.1-45.el9.x86_64"
     },
     "cyrus-sasl-gssapi": {
       "evra": "2.1.27-21.el9.x86_64"
@@ -553,19 +553,19 @@
       "evra": "2.4.0-12.el9.noarch"
     },
     "kernel": {
-      "evra": "5.14.0-765.el9.x86_64"
+      "evra": "5.14.0-769.el9.x86_64"
     },
     "kernel-core": {
-      "evra": "5.14.0-765.el9.x86_64"
+      "evra": "5.14.0-769.el9.x86_64"
     },
     "kernel-modules": {
-      "evra": "5.14.0-765.el9.x86_64"
+      "evra": "5.14.0-769.el9.x86_64"
     },
     "kernel-modules-core": {
-      "evra": "5.14.0-765.el9.x86_64"
+      "evra": "5.14.0-769.el9.x86_64"
     },
     "kernel-modules-extra": {
-      "evra": "5.14.0-765.el9.x86_64"
+      "evra": "5.14.0-769.el9.x86_64"
     },
     "kexec-tools": {
       "evra": "2.0.32-1.el9.x86_64"
@@ -670,7 +670,7 @@
       "evra": "1.7.2-9.el9.x86_64"
     },
     "libcurl": {
-      "evra": "7.76.1-44.el9.x86_64"
+      "evra": "7.76.1-45.el9.x86_64"
     },
     "libdaemon": {
       "evra": "0.14-23.el9.x86_64"
@@ -739,7 +739,7 @@
       "evra": "1.3.1-53.el9.x86_64"
     },
     "libipa_hbac": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "libjcat": {
       "evra": "0.1.6-3.el9.x86_64"
@@ -814,7 +814,7 @@
       "evra": "0.2.1-53.el9.x86_64"
     },
     "libpcap": {
-      "evra": "14:1.10.0-5.el9.x86_64"
+      "evra": "14:1.10.0-6.el9.x86_64"
     },
     "libpciaccess": {
       "evra": "0.16-7.el9.x86_64"
@@ -841,10 +841,10 @@
       "evra": "2.5.6-1.el9.x86_64"
     },
     "libselinux": {
-      "evra": "3.6-5.el9.x86_64"
+      "evra": "3.6-6.el9.x86_64"
     },
     "libselinux-utils": {
-      "evra": "3.6-5.el9.x86_64"
+      "evra": "3.6-6.el9.x86_64"
     },
     "libsemanage": {
       "evra": "3.6-5.el9.x86_64"
@@ -877,16 +877,16 @@
       "evra": "0.10.4-19.el9.noarch"
     },
     "libsss_certmap": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "libsss_idmap": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "libsss_nss_idmap": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "libsss_sudo": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "libstdc++": {
       "evra": "11.5.0-17.el9.x86_64"
@@ -1105,25 +1105,25 @@
       "evra": "9.9p1-17.el9.x86_64"
     },
     "openssl": {
-      "evra": "1:3.5.9-1.el9.x86_64"
+      "evra": "1:3.5.9-2.el9.x86_64"
     },
     "openssl-fips-provider": {
-      "evra": "1:3.5.9-1.el9.x86_64"
+      "evra": "1:3.5.9-2.el9.x86_64"
     },
     "openssl-libs": {
-      "evra": "1:3.5.9-1.el9.x86_64"
+      "evra": "1:3.5.9-2.el9.x86_64"
     },
     "os-prober": {
       "evra": "1.77-12.el9.x86_64"
     },
     "ostree": {
-      "evra": "2026.4-1.el9.x86_64"
+      "evra": "2026.7-2.el9.x86_64"
     },
     "ostree-grub2": {
-      "evra": "2026.4-1.el9.x86_64"
+      "evra": "2026.7-2.el9.x86_64"
     },
     "ostree-libs": {
-      "evra": "2026.4-1.el9.x86_64"
+      "evra": "2026.7-2.el9.x86_64"
     },
     "p11-kit": {
       "evra": "0.26.4-1.el9.x86_64"
@@ -1381,13 +1381,13 @@
       "evra": "20210518-3.el9.noarch"
     },
     "python-unversioned-command": {
-      "evra": "3.9.25-16.el9.noarch"
+      "evra": "3.9.25-17.el9.noarch"
     },
     "python3": {
-      "evra": "3.9.25-16.el9.x86_64"
+      "evra": "3.9.25-17.el9.x86_64"
     },
     "python3-audit": {
-      "evra": "3.1.5-9.el9.x86_64"
+      "evra": "3.1.5-10.el9.x86_64"
     },
     "python3-chardet": {
       "evra": "4.0.0-5.el9.noarch"
@@ -1447,10 +1447,10 @@
       "evra": "1.19.0-1.el9.x86_64"
     },
     "python3-libs": {
-      "evra": "3.9.25-16.el9.x86_64"
+      "evra": "3.9.25-17.el9.x86_64"
     },
     "python3-libselinux": {
-      "evra": "3.6-5.el9.x86_64"
+      "evra": "3.6-6.el9.x86_64"
     },
     "python3-libsemanage": {
       "evra": "3.6-5.el9.x86_64"
@@ -1471,7 +1471,7 @@
       "evra": "2.25.1-10.el9.noarch"
     },
     "python3-rpm": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "python3-setools": {
       "evra": "4.4.4-1.el9.x86_64"
@@ -1513,13 +1513,13 @@
       "evra": "1.2.6-9.el9.x86_64"
     },
     "rpm": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rpm-build-libs": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rpm-libs": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rpm-ostree": {
       "evra": "2026.1-5.el9.x86_64"
@@ -1528,16 +1528,16 @@
       "evra": "2026.1-5.el9.x86_64"
     },
     "rpm-plugin-selinux": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rpm-plugin-systemd-inhibit": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rpm-sign-libs": {
-      "evra": "4.16.1.3-43.el9.x86_64"
+      "evra": "4.16.1.3-44.el9.x86_64"
     },
     "rsync": {
-      "evra": "3.2.7-1.el9.x86_64"
+      "evra": "3.2.7-4.el9.x86_64"
     },
     "runc": {
       "evra": "4:1.4.2-2.el9.x86_64"
@@ -1558,10 +1558,10 @@
       "evra": "4.8-10.el9.x86_64"
     },
     "selinux-policy": {
-      "evra": "38.1.87-1.el9.noarch"
+      "evra": "38.1.88-1.el9.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "38.1.87-1.el9.noarch"
+      "evra": "38.1.88-1.el9.noarch"
     },
     "setup": {
       "evra": "2.13.7-10.el9.noarch"
@@ -1609,37 +1609,37 @@
       "evra": "0.1.4-2.el9.x86_64"
     },
     "sssd": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-ad": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-client": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-common": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-common-pac": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-ipa": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-krb5": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-krb5-common": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-ldap": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-nfs-idmap": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "sssd-proxy": {
-      "evra": "2.9.9-3.el9.x86_64"
+      "evra": "2.9.10-1.el9.x86_64"
     },
     "stalld": {
       "evra": "1.26.3-1.el9.x86_64"
@@ -1748,6 +1748,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-11-28T00:00:00Z"
+    "generated": "2026-12-01T00:00:00Z"
   }
 }
