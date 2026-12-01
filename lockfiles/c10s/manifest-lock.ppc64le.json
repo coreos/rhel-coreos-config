@@ -73,7 +73,7 @@
       "evra": "32:9.18.33-31.el10.ppc64le"
     },
     "bootc": {
-      "evra": "1.17.1-1.el10.ppc64le"
+      "evra": "1.17.5-1.el10.ppc64le"
     },
     "bootupd": {
       "evra": "0.2.35-2.el10.ppc64le"
@@ -163,7 +163,7 @@
       "evra": "0.21.3-10.el10.noarch"
     },
     "container-selinux": {
-      "evra": "4:2.250.0-1.el10.noarch"
+      "evra": "4:2.251.0-1.el10.noarch"
     },
     "containers-common": {
       "evra": "6:6.0-3.el10.noarch"
@@ -199,7 +199,7 @@
       "evra": "4.2-9.el10.ppc64le"
     },
     "crun": {
-      "evra": "1.30.1-1.el10.ppc64le"
+      "evra": "1.31-1.el10.ppc64le"
     },
     "crypto-policies": {
       "evra": "20260811-1.git4dcd294.el10.noarch"
@@ -208,10 +208,10 @@
       "evra": "20260811-1.git4dcd294.el10.noarch"
     },
     "cryptsetup": {
-      "evra": "2.8.6-2.el10.ppc64le"
+      "evra": "2.8.8-1.el10.ppc64le"
     },
     "cryptsetup-libs": {
-      "evra": "2.8.6-2.el10.ppc64le"
+      "evra": "2.8.8-1.el10.ppc64le"
     },
     "curl": {
       "evra": "8.12.1-9.el10.ppc64le"
@@ -322,7 +322,7 @@
       "evra": "2.4.3-4.el10.noarch"
     },
     "flatpak-session-helper": {
-      "evra": "1.18.0-2.el10.ppc64le"
+      "evra": "1.18.4-1.el10.ppc64le"
     },
     "fstrm": {
       "evra": "0.6.1-12.el10.ppc64le"
@@ -394,22 +394,22 @@
       "evra": "1.23.2-6.el10.ppc64le"
     },
     "grep": {
-      "evra": "3.11-10.el10.ppc64le"
+      "evra": "3.11-11.el10.ppc64le"
     },
     "grub2-common": {
-      "evra": "1:2.12-58.el10.noarch"
+      "evra": "1:2.12-60.el10.noarch"
     },
     "grub2-ppc64le": {
-      "evra": "1:2.12-58.el10.ppc64le"
+      "evra": "1:2.12-60.el10.ppc64le"
     },
     "grub2-ppc64le-modules": {
-      "evra": "1:2.12-58.el10.noarch"
+      "evra": "1:2.12-60.el10.noarch"
     },
     "grub2-tools": {
-      "evra": "1:2.12-58.el10.ppc64le"
+      "evra": "1:2.12-60.el10.ppc64le"
     },
     "grub2-tools-minimal": {
-      "evra": "1:2.12-58.el10.ppc64le"
+      "evra": "1:2.12-60.el10.ppc64le"
     },
     "gssproxy": {
       "evra": "0.9.2-10.el10.ppc64le"
@@ -499,19 +499,19 @@
       "evra": "1.0.61-3.el10.ppc64le"
     },
     "kernel": {
-      "evra": "6.12.0-284.el10.ppc64le"
+      "evra": "6.12.0-289.el10.ppc64le"
     },
     "kernel-core": {
-      "evra": "6.12.0-284.el10.ppc64le"
+      "evra": "6.12.0-289.el10.ppc64le"
     },
     "kernel-modules": {
-      "evra": "6.12.0-284.el10.ppc64le"
+      "evra": "6.12.0-289.el10.ppc64le"
     },
     "kernel-modules-core": {
-      "evra": "6.12.0-284.el10.ppc64le"
+      "evra": "6.12.0-289.el10.ppc64le"
     },
     "kernel-modules-extra": {
-      "evra": "6.12.0-284.el10.ppc64le"
+      "evra": "6.12.0-289.el10.ppc64le"
     },
     "kexec-tools": {
       "evra": "2.0.32-3.el10.ppc64le"
@@ -553,7 +553,7 @@
       "evra": "0.19-30.el10.ppc64le"
     },
     "libatomic": {
-      "evra": "14.4.1-4.el10.ppc64le"
+      "evra": "14.4.1-5.el10.ppc64le"
     },
     "libattr": {
       "evra": "2.6.0-2.el10.ppc64le"
@@ -661,13 +661,13 @@
       "evra": "1.14.0-7.el10.ppc64le"
     },
     "libgcc": {
-      "evra": "14.4.1-4.el10.ppc64le"
+      "evra": "14.4.1-5.el10.ppc64le"
     },
     "libgcrypt": {
       "evra": "1.11.0-7.el10.ppc64le"
     },
     "libgomp": {
-      "evra": "14.4.1-4.el10.ppc64le"
+      "evra": "14.4.1-5.el10.ppc64le"
     },
     "libgpg-error": {
       "evra": "1.50-2.el10.ppc64le"
@@ -688,7 +688,7 @@
       "evra": "1.3.1-58.el10.ppc64le"
     },
     "libipa_hbac": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "libjcat": {
       "evra": "0.2.2-2.el10.ppc64le"
@@ -712,7 +712,7 @@
       "evra": "4.24.5-101.el10.ppc64le"
     },
     "libluksmeta": {
-      "evra": "10-1.el10.ppc64le"
+      "evra": "11-1.el10.ppc64le"
     },
     "libmaxminddb": {
       "evra": "1.9.1-4.el10.ppc64le"
@@ -820,19 +820,19 @@
       "evra": "0.12.2-2.el10.noarch"
     },
     "libsss_certmap": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "libsss_idmap": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "libsss_nss_idmap": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "libsss_sudo": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "libstdc++": {
-      "evra": "14.4.1-4.el10.ppc64le"
+      "evra": "14.4.1-5.el10.ppc64le"
     },
     "libtalloc": {
       "evra": "2.4.4-100.el10.ppc64le"
@@ -850,7 +850,7 @@
       "evra": "1.3.5-2.el10.ppc64le"
     },
     "libudisks2": {
-      "evra": "2.11.1-2.el10.ppc64le"
+      "evra": "2.12.0-1.el10.ppc64le"
     },
     "libunistring": {
       "evra": "1.1-10.el10.ppc64le"
@@ -886,7 +886,7 @@
       "evra": "2.12.5-16.el10.ppc64le"
     },
     "libxmlb": {
-      "evra": "0.3.28-1.el10.ppc64le"
+      "evra": "0.3.30-1.el10.ppc64le"
     },
     "libyaml": {
       "evra": "0.2.5-16.el10.ppc64le"
@@ -916,7 +916,7 @@
       "evra": "5.4.8-1.el10.ppc64le"
     },
     "luksmeta": {
-      "evra": "10-1.el10.ppc64le"
+      "evra": "11-1.el10.ppc64le"
     },
     "lvm2": {
       "evra": "10:2.03.43-1.el10.ppc64le"
@@ -1030,22 +1030,22 @@
       "evra": "9.9p1-34.el10.ppc64le"
     },
     "openssl-fips-provider": {
-      "evra": "1:3.5.9-1.el10.ppc64le"
+      "evra": "1:3.5.9-2.el10.ppc64le"
     },
     "openssl-libs": {
-      "evra": "1:3.5.9-1.el10.ppc64le"
+      "evra": "1:3.5.9-2.el10.ppc64le"
     },
     "os-prober": {
       "evra": "1.81-9.el10.ppc64le"
     },
     "ostree": {
-      "evra": "2026.4-1.el10.ppc64le"
+      "evra": "2026.7-2.el10.ppc64le"
     },
     "ostree-grub2": {
-      "evra": "2026.4-1.el10.ppc64le"
+      "evra": "2026.7-2.el10.ppc64le"
     },
     "ostree-libs": {
-      "evra": "2026.4-1.el10.ppc64le"
+      "evra": "2026.7-2.el10.ppc64le"
     },
     "p11-kit": {
       "evra": "0.26.4-1.el10.ppc64le"
@@ -1087,7 +1087,7 @@
       "evra": "2.1.0-3.el10.ppc64le"
     },
     "podman": {
-      "evra": "7:6.1.0-3.el10.ppc64le"
+      "evra": "7:6.2.0-1.el10.ppc64le"
     },
     "podman-sequoia": {
       "evra": "0.4.0~pqc.3-1.el10.ppc64le"
@@ -1219,7 +1219,7 @@
       "evra": "2.32.4-1.el10.noarch"
     },
     "python3-rpm": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "python3-setools": {
       "evra": "4.7.1-1.1.el10.ppc64le"
@@ -1258,13 +1258,13 @@
       "evra": "1.2.9-2.el10.ppc64le"
     },
     "rpm": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-build-libs": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-libs": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-ostree": {
       "evra": "2026.3-2.el10.ppc64le"
@@ -1273,22 +1273,22 @@
       "evra": "2026.3-2.el10.ppc64le"
     },
     "rpm-plugin-audit": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-plugin-selinux": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-plugin-syslog": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rpm-sequoia": {
       "evra": "1.10.2.3-1.el10.ppc64le"
     },
     "rpm-sign-libs": {
-      "evra": "4.19.1.1-29.el10.ppc64le"
+      "evra": "4.19.1.1-30.el10.ppc64le"
     },
     "rsync": {
-      "evra": "3.5.0-1.el10.ppc64le"
+      "evra": "3.5.0-4.el10.ppc64le"
     },
     "samba-client-libs": {
       "evra": "4.24.5-101.el10.ppc64le"
@@ -1336,7 +1336,7 @@
       "evra": "2.3-8.el10.ppc64le"
     },
     "skopeo": {
-      "evra": "3:1.24.0-3.el10.ppc64le"
+      "evra": "3:1.25.2-2.el10.ppc64le"
     },
     "slang": {
       "evra": "2.3.3-8.el10.ppc64le"
@@ -1348,7 +1348,7 @@
       "evra": "1.7.4.4-10.el10.ppc64le"
     },
     "sos": {
-      "evra": "4.11.2-8.el10.noarch"
+      "evra": "4.12.1-2.el10.noarch"
     },
     "sqlite-libs": {
       "evra": "3.46.1-6.el10.ppc64le"
@@ -1357,37 +1357,37 @@
       "evra": "0.1.4-9.el10.ppc64le"
     },
     "sssd": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-ad": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-client": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-common": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-common-pac": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-ipa": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-krb5": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-krb5-common": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-ldap": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-nfs-idmap": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "sssd-proxy": {
-      "evra": "2.13.1-3.el10.ppc64le"
+      "evra": "2.13.2-1.el10.ppc64le"
     },
     "stalld": {
       "evra": "1.26.3-1.el10.ppc64le"
@@ -1405,19 +1405,19 @@
       "evra": "1.9.17-13.p2.el10.ppc64le"
     },
     "systemd": {
-      "evra": "257-35.el10.ppc64le"
+      "evra": "257-37.el10.ppc64le"
     },
     "systemd-journal-remote": {
-      "evra": "257-35.el10.ppc64le"
+      "evra": "257-37.el10.ppc64le"
     },
     "systemd-libs": {
-      "evra": "257-35.el10.ppc64le"
+      "evra": "257-37.el10.ppc64le"
     },
     "systemd-pam": {
-      "evra": "257-35.el10.ppc64le"
+      "evra": "257-37.el10.ppc64le"
     },
     "systemd-udev": {
-      "evra": "257-35.el10.ppc64le"
+      "evra": "257-37.el10.ppc64le"
     },
     "tar": {
       "evra": "2:1.35-13.el10.ppc64le"
@@ -1441,7 +1441,7 @@
       "evra": "2026f-1.el10.noarch"
     },
     "udisks2": {
-      "evra": "2.11.1-2.el10.ppc64le"
+      "evra": "2.12.0-1.el10.ppc64le"
     },
     "userspace-rcu": {
       "evra": "0.14.0-7.el10.ppc64le"
@@ -1487,6 +1487,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-11-28T00:00:00Z"
+    "generated": "2026-12-01T00:00:00Z"
   }
 }
