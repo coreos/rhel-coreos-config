@@ -1,7 +1,7 @@
 [submodule "fedora-coreos-config"]
 	path = fedora-coreos-config
 	url = https://github.com/coreos/fedora-coreos-config
-	branch = testing-devel
+	branch = rhel-9.8
 [submodule "tec-coreos-config"]
 	path = off-layering/cocl/tec-coreos-config
 	url = https://github.com/trusted-execution-clusters/fedora-coreos-tec-config
