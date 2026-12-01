@@ -13,8 +13,8 @@ To support building both a RHEL-based and a CentOS Stream-based CoreOS, the
 coreos-assembler concept of [variants] is used. The following variants are
 supported:
 
-- RHEL-based variants: `rhel-9.8`, `rhel-10.2`
-- CentOS Stream-based variants: `c9s`, `c10s`
+- RHEL-based variants: `rhel-9.8`
+- CentOS Stream-based variants: `c9s`
 
 The default variant is `rhel-9.8`.
 
