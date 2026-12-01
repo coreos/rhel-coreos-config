@@ -154,32 +154,6 @@
       ],
       "recreateWhen": "always",
       "rebaseWhen": "always"
-    },
-    {
-      "matchManagers": [
-        "custom.regex"
-      ],
-      "addLabels": [
-        "lgtm"
-      ],
-      "matchPackageNames": [
-        "/registry.redhat.io/rhel9/rhel-bootc.*/"
-      ],
-      "matchFileNames": [
-        "build-args-rhel-9.*\\.conf"
-      ],
-      "allowedVersions": "/^9\\.8/",
-      "groupName": "rhel-9 update",
-      "commitMessagePrefix": "NO-JIRA: ",
-      "commitMessageTopic": "bootc rhel-9 base image",
-      "commitMessageExtra": "",
-      "branchPrefix": "mintmaker-",
-      "additionalBranchPrefix": "",
-      "schedule": [
-        "* 0-12 * * 0"
-      ],
-      "recreateWhen": "always",
-      "rebaseWhen": "always"
     }
   ]
 }

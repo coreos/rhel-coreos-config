@@ -6,7 +6,6 @@ set -euo pipefail
 # content.
 
 urls=(
-    "http://base-4-22-rhel98.ocp.svc.cluster.local"
     "http://base-4-22-rhel102.ocp.svc.cluster.local"
 )
 

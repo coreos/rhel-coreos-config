@@ -17,13 +17,6 @@ ostree-layers:
   - overlay.d/30gcp-udev-rules
 
 conditional-include:
-  # Configuration specific to el9
-  - if: osversion == "centos-9"
-    include:
-      - manifest-el9-shared.yaml
-  - if: osversion == "rhel-9.8"
-    include:
-      - manifest-el9-shared.yaml
   # Configuration specific to el10
   - if: osversion == "centos-10"
     include:
