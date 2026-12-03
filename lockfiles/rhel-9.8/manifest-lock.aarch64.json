@@ -976,7 +976,7 @@
       "evra": "4.1.0-10.el9.aarch64"
     },
     "mstflint": {
-      "evra": "4.34.0-4.el9.aarch64"
+      "evra": "4.34.0-5.el9_8.aarch64"
     },
     "nano": {
       "evra": "5.6.1-7.el9.aarch64"
@@ -1706,6 +1706,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-01T00:00:00Z"
+    "generated": "2026-12-03T00:00:00Z"
   }
 }
