@@ -4,7 +4,7 @@ conditional-include:
 ##  include:
 ##    packages:
 ##      - foo-1.2
-##- if: osversion == "rhel-10.2"
+##- if: osversion == "rhel-10.4"
 ##  include:
 ##    packages:
 ##      - foo-1.2
