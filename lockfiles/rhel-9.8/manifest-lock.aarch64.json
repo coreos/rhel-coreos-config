@@ -379,7 +379,7 @@
       "evra": "2.52.0-1.el9.aarch64"
     },
     "glib2": {
-      "evra": "2.68.4-19.el9_8.10.aarch64"
+      "evra": "2.68.4-19.el9_8.11.aarch64"
     },
     "glibc": {
       "evra": "2.34-284.el9_8.4.aarch64"
@@ -523,19 +523,19 @@
       "evra": "2.4.0-12.el9_8.noarch"
     },
     "kernel": {
-      "evra": "5.14.0-687.70.1.el9_8.aarch64"
+      "evra": "5.14.0-687.72.1.el9_8.aarch64"
     },
     "kernel-core": {
-      "evra": "5.14.0-687.70.1.el9_8.aarch64"
+      "evra": "5.14.0-687.72.1.el9_8.aarch64"
     },
     "kernel-modules": {
-      "evra": "5.14.0-687.70.1.el9_8.aarch64"
+      "evra": "5.14.0-687.72.1.el9_8.aarch64"
     },
     "kernel-modules-core": {
-      "evra": "5.14.0-687.70.1.el9_8.aarch64"
+      "evra": "5.14.0-687.72.1.el9_8.aarch64"
     },
     "kernel-modules-extra": {
-      "evra": "5.14.0-687.70.1.el9_8.aarch64"
+      "evra": "5.14.0-687.72.1.el9_8.aarch64"
     },
     "kexec-tools": {
       "evra": "2.0.29-17.el9.aarch64"
@@ -976,7 +976,7 @@
       "evra": "4.1.0-10.el9.aarch64"
     },
     "mstflint": {
-      "evra": "4.34.0-4.el9.aarch64"
+      "evra": "4.34.0-5.el9_8.aarch64"
     },
     "nano": {
       "evra": "5.6.1-7.el9.aarch64"
@@ -1706,6 +1706,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-01T00:00:00Z"
+    "generated": "2026-12-07T00:00:00Z"
   }
 }
