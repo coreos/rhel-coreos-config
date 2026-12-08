@@ -478,10 +478,10 @@
       "evra": "2:1.9.4-5.el9.ppc64le"
     },
     "iscsi-initiator-utils": {
-      "evra": "6.2.1.11-1.git4b3e853.el9_8.2.ppc64le"
+      "evra": "6.2.1.11-1.git4b3e853.el9_8.3.ppc64le"
     },
     "iscsi-initiator-utils-iscsiuio": {
-      "evra": "6.2.1.11-1.git4b3e853.el9_8.2.ppc64le"
+      "evra": "6.2.1.11-1.git4b3e853.el9_8.3.ppc64le"
     },
     "isns-utils-libs": {
       "evra": "0.101-4.el9_8.1.ppc64le"
@@ -1703,6 +1703,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-07T00:00:00Z"
+    "generated": "2026-12-08T00:00:00Z"
   }
 }
