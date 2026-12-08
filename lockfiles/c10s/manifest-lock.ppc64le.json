@@ -235,16 +235,16 @@
       "evra": "1:1.14.10-6.el10.ppc64le"
     },
     "device-mapper": {
-      "evra": "10:1.02.217-1.el10.ppc64le"
+      "evra": "10:1.02.218-1.el10.ppc64le"
     },
     "device-mapper-event": {
-      "evra": "10:1.02.217-1.el10.ppc64le"
+      "evra": "10:1.02.218-1.el10.ppc64le"
     },
     "device-mapper-event-libs": {
-      "evra": "10:1.02.217-1.el10.ppc64le"
+      "evra": "10:1.02.218-1.el10.ppc64le"
     },
     "device-mapper-libs": {
-      "evra": "10:1.02.217-1.el10.ppc64le"
+      "evra": "10:1.02.218-1.el10.ppc64le"
     },
     "device-mapper-multipath": {
       "evra": "0.9.9-20.el10.ppc64le"
@@ -319,7 +319,7 @@
       "evra": "1:4.10.0-5.el10.ppc64le"
     },
     "firewalld-filesystem": {
-      "evra": "2.4.3-4.el10.noarch"
+      "evra": "2.5.2-1.el10.noarch"
     },
     "flatpak-session-helper": {
       "evra": "1.18.4-1.el10.ppc64le"
@@ -445,10 +445,10 @@
       "evra": "1.0.3-12.el10.ppc64le"
     },
     "iproute": {
-      "evra": "7.0.0-2.el10.ppc64le"
+      "evra": "7.3.0-1.el10.ppc64le"
     },
     "iproute-tc": {
-      "evra": "7.0.0-2.el10.ppc64le"
+      "evra": "7.3.0-1.el10.ppc64le"
     },
     "iptables-libs": {
       "evra": "1.8.13-1.el10.ppc64le"
@@ -499,19 +499,19 @@
       "evra": "1.0.61-3.el10.ppc64le"
     },
     "kernel": {
-      "evra": "6.12.0-289.el10.ppc64le"
+      "evra": "6.12.0-292.el10.ppc64le"
     },
     "kernel-core": {
-      "evra": "6.12.0-289.el10.ppc64le"
+      "evra": "6.12.0-292.el10.ppc64le"
     },
     "kernel-modules": {
-      "evra": "6.12.0-289.el10.ppc64le"
+      "evra": "6.12.0-292.el10.ppc64le"
     },
     "kernel-modules-core": {
-      "evra": "6.12.0-289.el10.ppc64le"
+      "evra": "6.12.0-292.el10.ppc64le"
     },
     "kernel-modules-extra": {
-      "evra": "6.12.0-289.el10.ppc64le"
+      "evra": "6.12.0-292.el10.ppc64le"
     },
     "kexec-tools": {
       "evra": "2.0.32-3.el10.ppc64le"
@@ -532,7 +532,7 @@
       "evra": "0.9.9-20.el10.ppc64le"
     },
     "krb5-libs": {
-      "evra": "1.21.3-11.el10.ppc64le"
+      "evra": "1.22.3-1.el10.ppc64le"
     },
     "less": {
       "evra": "661-3.el10.ppc64le"
@@ -565,37 +565,37 @@
       "evra": "2.40.2-23.el10.ppc64le"
     },
     "libblockdev": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-crypto": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-fs": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-loop": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-mdraid": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-nvme": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-part": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-smart": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-swap": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libblockdev-utils": {
-      "evra": "3.6.0-1.el10.ppc64le"
+      "evra": "3.6.0-2.el10.ppc64le"
     },
     "libbpf": {
-      "evra": "2:1.7.0-2.el10.ppc64le"
+      "evra": "2:1.8.0-1.el10.ppc64le"
     },
     "libbrotli": {
       "evra": "1.1.0-9.el10.ppc64le"
@@ -634,10 +634,10 @@
       "evra": "0.73.1-17.el10.ppc64le"
     },
     "libdnf-plugin-subscription-manager": {
-      "evra": "1.30.16-1.el10.ppc64le"
+      "evra": "1.30.17-1.el10.ppc64le"
     },
     "libdrm": {
-      "evra": "2.4.128-1.el10.ppc64le"
+      "evra": "2.4.134-1.el10.ppc64le"
     },
     "libeconf": {
       "evra": "0.6.2-4.el10.ppc64le"
@@ -760,7 +760,7 @@
       "evra": "0.2.1-58.el10.ppc64le"
     },
     "libpcap": {
-      "evra": "14:1.10.4-8.el10.ppc64le"
+      "evra": "14:1.10.4-9.el10.ppc64le"
     },
     "libpciaccess": {
       "evra": "0.16-16.el10.ppc64le"
@@ -919,10 +919,10 @@
       "evra": "11-1.el10.ppc64le"
     },
     "lvm2": {
-      "evra": "10:2.03.43-1.el10.ppc64le"
+      "evra": "10:2.03.44-1.el10.ppc64le"
     },
     "lvm2-libs": {
-      "evra": "10:2.03.43-1.el10.ppc64le"
+      "evra": "10:2.03.44-1.el10.ppc64le"
     },
     "lz4-libs": {
       "evra": "1.9.4-8.el10.ppc64le"
@@ -973,7 +973,7 @@
       "evra": "4:7.92-5.el10.ppc64le"
     },
     "nmstate": {
-      "evra": "2.2.62-4.el10.ppc64le"
+      "evra": "2.2.64-1.el10.ppc64le"
     },
     "npth": {
       "evra": "1.6-21.el10.ppc64le"
@@ -1048,10 +1048,10 @@
       "evra": "2026.7-2.el10.ppc64le"
     },
     "p11-kit": {
-      "evra": "0.26.4-1.el10.ppc64le"
+      "evra": "0.26.6-1.el10.ppc64le"
     },
     "p11-kit-trust": {
-      "evra": "0.26.4-1.el10.ppc64le"
+      "evra": "0.26.6-1.el10.ppc64le"
     },
     "pam": {
       "evra": "1.6.1-11.el10.ppc64le"
@@ -1099,10 +1099,10 @@
       "evra": "3.11-1.el10.noarch"
     },
     "polkit": {
-      "evra": "125-6.el10.ppc64le"
+      "evra": "125-7.el10.ppc64le"
     },
     "polkit-libs": {
-      "evra": "125-6.el10.ppc64le"
+      "evra": "125-7.el10.ppc64le"
     },
     "popt": {
       "evra": "1.19-9.el10.ppc64le"
@@ -1126,7 +1126,7 @@
       "evra": "20240107-5.el10.noarch"
     },
     "python3": {
-      "evra": "3.12.16-2.el10.ppc64le"
+      "evra": "3.12.16-3.el10.ppc64le"
     },
     "python3-audit": {
       "evra": "4.2.1-3.el10.ppc64le"
@@ -1135,7 +1135,7 @@
       "evra": "3.4.2-1.el10.noarch"
     },
     "python3-cloud-what": {
-      "evra": "1.30.16-1.el10.ppc64le"
+      "evra": "1.30.17-1.el10.ppc64le"
     },
     "python3-dateutil": {
       "evra": "1:2.9.0.post0-1.el10.noarch"
@@ -1189,7 +1189,7 @@
       "evra": "1.19.0-1.el10.ppc64le"
     },
     "python3-libs": {
-      "evra": "3.12.16-2.el10.ppc64le"
+      "evra": "3.12.16-3.el10.ppc64le"
     },
     "python3-libselinux": {
       "evra": "3.11-3.el10.ppc64le"
@@ -1231,7 +1231,7 @@
       "evra": "1.16.0-16.el10.noarch"
     },
     "python3-subscription-manager-rhsm": {
-      "evra": "1.30.16-1.el10.ppc64le"
+      "evra": "1.30.17-1.el10.ppc64le"
     },
     "python3-systemd": {
       "evra": "235-11.el10.ppc64le"
@@ -1306,10 +1306,10 @@
       "evra": "4.9-5.el10.ppc64le"
     },
     "selinux-policy": {
-      "evra": "42.1.28-1.el10.noarch"
+      "evra": "42.1.29-1.el10.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "42.1.28-1.el10.noarch"
+      "evra": "42.1.29-1.el10.noarch"
     },
     "sequoia-sq": {
       "evra": "1.4.0.2-3.el10.ppc64le"
@@ -1351,7 +1351,7 @@
       "evra": "4.12.1-2.el10.noarch"
     },
     "sqlite-libs": {
-      "evra": "3.46.1-6.el10.ppc64le"
+      "evra": "3.46.1-7.el10.ppc64le"
     },
     "ssh-key-dir": {
       "evra": "0.1.4-9.el10.ppc64le"
@@ -1396,7 +1396,7 @@
       "evra": "6.12-3.el10.ppc64le"
     },
     "subscription-manager": {
-      "evra": "1.30.16-1.el10.ppc64le"
+      "evra": "1.30.17-1.el10.ppc64le"
     },
     "subscription-manager-rhsm-certificates": {
       "evra": "20220623-6.el10.noarch"
@@ -1405,19 +1405,19 @@
       "evra": "1.9.17-13.p2.el10.ppc64le"
     },
     "systemd": {
-      "evra": "257-37.el10.ppc64le"
+      "evra": "257-41.el10.ppc64le"
     },
     "systemd-journal-remote": {
-      "evra": "257-37.el10.ppc64le"
+      "evra": "257-41.el10.ppc64le"
     },
     "systemd-libs": {
-      "evra": "257-37.el10.ppc64le"
+      "evra": "257-41.el10.ppc64le"
     },
     "systemd-pam": {
-      "evra": "257-37.el10.ppc64le"
+      "evra": "257-41.el10.ppc64le"
     },
     "systemd-udev": {
-      "evra": "257-37.el10.ppc64le"
+      "evra": "257-41.el10.ppc64le"
     },
     "tar": {
       "evra": "2:1.35-13.el10.ppc64le"
@@ -1487,6 +1487,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-07T00:00:00Z"
+    "generated": "2026-12-08T00:00:00Z"
   }
 }

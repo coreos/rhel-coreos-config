@@ -244,16 +244,16 @@
       "evra": "1:1.14.10-6.el10.x86_64"
     },
     "device-mapper": {
-      "evra": "10:1.02.217-1.el10.x86_64"
+      "evra": "10:1.02.218-1.el10.x86_64"
     },
     "device-mapper-event": {
-      "evra": "10:1.02.217-1.el10.x86_64"
+      "evra": "10:1.02.218-1.el10.x86_64"
     },
     "device-mapper-event-libs": {
-      "evra": "10:1.02.217-1.el10.x86_64"
+      "evra": "10:1.02.218-1.el10.x86_64"
     },
     "device-mapper-libs": {
-      "evra": "10:1.02.217-1.el10.x86_64"
+      "evra": "10:1.02.218-1.el10.x86_64"
     },
     "device-mapper-multipath": {
       "evra": "0.9.9-20.el10.x86_64"
@@ -343,7 +343,7 @@
       "evra": "1:4.10.0-5.el10.x86_64"
     },
     "firewalld-filesystem": {
-      "evra": "2.4.3-4.el10.noarch"
+      "evra": "2.5.2-1.el10.noarch"
     },
     "flatpak-session-helper": {
       "evra": "1.18.4-1.el10.x86_64"
@@ -472,10 +472,10 @@
       "evra": "1.0.3-12.el10.x86_64"
     },
     "iproute": {
-      "evra": "7.0.0-2.el10.x86_64"
+      "evra": "7.3.0-1.el10.x86_64"
     },
     "iproute-tc": {
-      "evra": "7.0.0-2.el10.x86_64"
+      "evra": "7.3.0-1.el10.x86_64"
     },
     "iptables-libs": {
       "evra": "1.8.13-1.el10.x86_64"
@@ -526,19 +526,19 @@
       "evra": "1.0.61-3.el10.x86_64"
     },
     "kernel": {
-      "evra": "6.12.0-289.el10.x86_64"
+      "evra": "6.12.0-292.el10.x86_64"
     },
     "kernel-core": {
-      "evra": "6.12.0-289.el10.x86_64"
+      "evra": "6.12.0-292.el10.x86_64"
     },
     "kernel-modules": {
-      "evra": "6.12.0-289.el10.x86_64"
+      "evra": "6.12.0-292.el10.x86_64"
     },
     "kernel-modules-core": {
-      "evra": "6.12.0-289.el10.x86_64"
+      "evra": "6.12.0-292.el10.x86_64"
     },
     "kernel-modules-extra": {
-      "evra": "6.12.0-289.el10.x86_64"
+      "evra": "6.12.0-292.el10.x86_64"
     },
     "kexec-tools": {
       "evra": "2.0.32-3.el10.x86_64"
@@ -559,7 +559,7 @@
       "evra": "0.9.9-20.el10.x86_64"
     },
     "krb5-libs": {
-      "evra": "1.21.3-11.el10.x86_64"
+      "evra": "1.22.3-1.el10.x86_64"
     },
     "less": {
       "evra": "661-3.el10.x86_64"
@@ -589,37 +589,37 @@
       "evra": "2.40.2-23.el10.x86_64"
     },
     "libblockdev": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-crypto": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-fs": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-loop": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-mdraid": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-nvme": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-part": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-smart": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-swap": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libblockdev-utils": {
-      "evra": "3.6.0-1.el10.x86_64"
+      "evra": "3.6.0-2.el10.x86_64"
     },
     "libbpf": {
-      "evra": "2:1.7.0-2.el10.x86_64"
+      "evra": "2:1.8.0-1.el10.x86_64"
     },
     "libbrotli": {
       "evra": "1.1.0-9.el10.x86_64"
@@ -658,10 +658,10 @@
       "evra": "0.73.1-17.el10.x86_64"
     },
     "libdnf-plugin-subscription-manager": {
-      "evra": "1.30.16-1.el10.x86_64"
+      "evra": "1.30.17-1.el10.x86_64"
     },
     "libdrm": {
-      "evra": "2.4.128-1.el10.x86_64"
+      "evra": "2.4.134-1.el10.x86_64"
     },
     "libeconf": {
       "evra": "0.6.2-4.el10.x86_64"
@@ -787,7 +787,7 @@
       "evra": "0.2.1-58.el10.x86_64"
     },
     "libpcap": {
-      "evra": "14:1.10.4-8.el10.x86_64"
+      "evra": "14:1.10.4-9.el10.x86_64"
     },
     "libpciaccess": {
       "evra": "0.16-16.el10.x86_64"
@@ -946,10 +946,10 @@
       "evra": "11-1.el10.x86_64"
     },
     "lvm2": {
-      "evra": "10:2.03.43-1.el10.x86_64"
+      "evra": "10:2.03.44-1.el10.x86_64"
     },
     "lvm2-libs": {
-      "evra": "10:2.03.43-1.el10.x86_64"
+      "evra": "10:2.03.44-1.el10.x86_64"
     },
     "lz4-libs": {
       "evra": "1.9.4-8.el10.x86_64"
@@ -1006,7 +1006,7 @@
       "evra": "4:7.92-5.el10.x86_64"
     },
     "nmstate": {
-      "evra": "2.2.62-4.el10.x86_64"
+      "evra": "2.2.64-1.el10.x86_64"
     },
     "npth": {
       "evra": "1.6-21.el10.x86_64"
@@ -1084,10 +1084,10 @@
       "evra": "2026.7-2.el10.x86_64"
     },
     "p11-kit": {
-      "evra": "0.26.4-1.el10.x86_64"
+      "evra": "0.26.6-1.el10.x86_64"
     },
     "p11-kit-trust": {
-      "evra": "0.26.4-1.el10.x86_64"
+      "evra": "0.26.6-1.el10.x86_64"
     },
     "pam": {
       "evra": "1.6.1-11.el10.x86_64"
@@ -1135,10 +1135,10 @@
       "evra": "3.11-1.el10.noarch"
     },
     "polkit": {
-      "evra": "125-6.el10.x86_64"
+      "evra": "125-7.el10.x86_64"
     },
     "polkit-libs": {
-      "evra": "125-6.el10.x86_64"
+      "evra": "125-7.el10.x86_64"
     },
     "popt": {
       "evra": "1.19-9.el10.x86_64"
@@ -1156,7 +1156,7 @@
       "evra": "20240107-5.el10.noarch"
     },
     "python3": {
-      "evra": "3.12.16-2.el10.x86_64"
+      "evra": "3.12.16-3.el10.x86_64"
     },
     "python3-audit": {
       "evra": "4.2.1-3.el10.x86_64"
@@ -1165,7 +1165,7 @@
       "evra": "3.4.2-1.el10.noarch"
     },
     "python3-cloud-what": {
-      "evra": "1.30.16-1.el10.x86_64"
+      "evra": "1.30.17-1.el10.x86_64"
     },
     "python3-dateutil": {
       "evra": "1:2.9.0.post0-1.el10.noarch"
@@ -1219,7 +1219,7 @@
       "evra": "1.19.0-1.el10.x86_64"
     },
     "python3-libs": {
-      "evra": "3.12.16-2.el10.x86_64"
+      "evra": "3.12.16-3.el10.x86_64"
     },
     "python3-libselinux": {
       "evra": "3.11-3.el10.x86_64"
@@ -1261,7 +1261,7 @@
       "evra": "1.16.0-16.el10.noarch"
     },
     "python3-subscription-manager-rhsm": {
-      "evra": "1.30.16-1.el10.x86_64"
+      "evra": "1.30.17-1.el10.x86_64"
     },
     "python3-systemd": {
       "evra": "235-11.el10.x86_64"
@@ -1336,10 +1336,10 @@
       "evra": "4.9-5.el10.x86_64"
     },
     "selinux-policy": {
-      "evra": "42.1.28-1.el10.noarch"
+      "evra": "42.1.29-1.el10.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "42.1.28-1.el10.noarch"
+      "evra": "42.1.29-1.el10.noarch"
     },
     "sequoia-sq": {
       "evra": "1.4.0.2-3.el10.x86_64"
@@ -1381,7 +1381,7 @@
       "evra": "4.12.1-2.el10.noarch"
     },
     "sqlite-libs": {
-      "evra": "3.46.1-6.el10.x86_64"
+      "evra": "3.46.1-7.el10.x86_64"
     },
     "ssh-key-dir": {
       "evra": "0.1.4-9.el10.x86_64"
@@ -1426,7 +1426,7 @@
       "evra": "6.12-3.el10.x86_64"
     },
     "subscription-manager": {
-      "evra": "1.30.16-1.el10.x86_64"
+      "evra": "1.30.17-1.el10.x86_64"
     },
     "subscription-manager-rhsm-certificates": {
       "evra": "20220623-6.el10.noarch"
@@ -1435,19 +1435,19 @@
       "evra": "1.9.17-13.p2.el10.x86_64"
     },
     "systemd": {
-      "evra": "257-37.el10.x86_64"
+      "evra": "257-41.el10.x86_64"
     },
     "systemd-journal-remote": {
-      "evra": "257-37.el10.x86_64"
+      "evra": "257-41.el10.x86_64"
     },
     "systemd-libs": {
-      "evra": "257-37.el10.x86_64"
+      "evra": "257-41.el10.x86_64"
     },
     "systemd-pam": {
-      "evra": "257-37.el10.x86_64"
+      "evra": "257-41.el10.x86_64"
     },
     "systemd-udev": {
-      "evra": "257-37.el10.x86_64"
+      "evra": "257-41.el10.x86_64"
     },
     "tar": {
       "evra": "2:1.35-13.el10.x86_64"
@@ -1523,6 +1523,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-07T00:00:00Z"
+    "generated": "2026-12-08T00:00:00Z"
   }
 }
