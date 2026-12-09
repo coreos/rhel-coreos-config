@@ -1,22 +1,22 @@
 {
   "packages": {
     "NetworkManager": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "NetworkManager-cloud-setup": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "NetworkManager-libnm": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "NetworkManager-ovs": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "NetworkManager-team": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "NetworkManager-tui": {
-      "evra": "1:1.54.4-4.el9.aarch64"
+      "evra": "1:1.54.4-5.el9.aarch64"
     },
     "WALinuxAgent-udev": {
       "evra": "2.14.0.1-4.el9.noarch"
@@ -268,10 +268,10 @@
       "evra": "1:3.6-2.el9.aarch64"
     },
     "dnf": {
-      "evra": "4.14.0-37.el9.noarch"
+      "evra": "4.14.0-38.el9.noarch"
     },
     "dnf-data": {
-      "evra": "4.14.0-37.el9.noarch"
+      "evra": "4.14.0-38.el9.noarch"
     },
     "dnsmasq": {
       "evra": "2.85-22.el9.aarch64"
@@ -427,7 +427,7 @@
       "evra": "1:6.2.0-13.el9.aarch64"
     },
     "gnupg2": {
-      "evra": "2.3.3-5.el9.aarch64"
+      "evra": "2.3.3-6.el9.aarch64"
     },
     "gnutls": {
       "evra": "3.8.10-9.el9.aarch64"
@@ -490,10 +490,10 @@
       "evra": "1.0.0-5.el9.aarch64"
     },
     "iproute": {
-      "evra": "6.17.0-3.el9.aarch64"
+      "evra": "7.3.0-1.el9.aarch64"
     },
     "iproute-tc": {
-      "evra": "6.17.0-3.el9.aarch64"
+      "evra": "7.3.0-1.el9.aarch64"
     },
     "iptables-libs": {
       "evra": "1.8.10-11.el9.aarch64"
@@ -508,10 +508,10 @@
       "evra": "2:1.9.4-5.el9.aarch64"
     },
     "iscsi-initiator-utils": {
-      "evra": "6.2.1.13-0.gita65ce4b.el9.aarch64"
+      "evra": "6.2.1.13-1.gita65ce4b.el9.aarch64"
     },
     "iscsi-initiator-utils-iscsiuio": {
-      "evra": "6.2.1.13-0.gita65ce4b.el9.aarch64"
+      "evra": "6.2.1.13-1.gita65ce4b.el9.aarch64"
     },
     "isns-utils-libs": {
       "evra": "0.101-5.el9.aarch64"
@@ -541,19 +541,19 @@
       "evra": "2.4.0-12.el9.noarch"
     },
     "kernel": {
-      "evra": "5.14.0-769.el9.aarch64"
+      "evra": "5.14.0-772.el9.aarch64"
     },
     "kernel-core": {
-      "evra": "5.14.0-769.el9.aarch64"
+      "evra": "5.14.0-772.el9.aarch64"
     },
     "kernel-modules": {
-      "evra": "5.14.0-769.el9.aarch64"
+      "evra": "5.14.0-772.el9.aarch64"
     },
     "kernel-modules-core": {
-      "evra": "5.14.0-769.el9.aarch64"
+      "evra": "5.14.0-772.el9.aarch64"
     },
     "kernel-modules-extra": {
-      "evra": "5.14.0-769.el9.aarch64"
+      "evra": "5.14.0-772.el9.aarch64"
     },
     "kexec-tools": {
       "evra": "2.0.32-1.el9.aarch64"
@@ -574,7 +574,7 @@
       "evra": "0.8.7-48.el9.aarch64"
     },
     "krb5-libs": {
-      "evra": "1.21.1-10.el9.aarch64"
+      "evra": "1.22.3-1.el9.aarch64"
     },
     "less": {
       "evra": "590-6.el9.aarch64"
@@ -607,28 +607,28 @@
       "evra": "2.37.4-27.el9.aarch64"
     },
     "libblockdev": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-crypto": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-fs": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-loop": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-mdraid": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-part": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-swap": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libblockdev-utils": {
-      "evra": "2.28-17.el9.aarch64"
+      "evra": "2.28-18.el9.aarch64"
     },
     "libbpf": {
       "evra": "2:1.5.0-3.el9.aarch64"
@@ -676,7 +676,7 @@
       "evra": "0.69.0-21.el9.aarch64"
     },
     "libdnf-plugin-subscription-manager": {
-      "evra": "1.29.55-1.el9.aarch64"
+      "evra": "1.29.56-1.el9.aarch64"
     },
     "libdrm": {
       "evra": "2.4.128-1.el9.aarch64"
@@ -1027,7 +1027,7 @@
       "evra": "3:7.92-5.el9.aarch64"
     },
     "nmstate": {
-      "evra": "2.2.62-3.el9.aarch64"
+      "evra": "2.2.64-1.el9.aarch64"
     },
     "npth": {
       "evra": "1.6-8.el9.aarch64"
@@ -1081,13 +1081,13 @@
       "evra": "9.9p1-17.el9.aarch64"
     },
     "openssl": {
-      "evra": "1:3.5.9-2.el9.aarch64"
+      "evra": "1:3.5.10-1.el9.aarch64"
     },
     "openssl-fips-provider": {
-      "evra": "1:3.5.9-2.el9.aarch64"
+      "evra": "1:3.5.10-1.el9.aarch64"
     },
     "openssl-libs": {
-      "evra": "1:3.5.9-2.el9.aarch64"
+      "evra": "1:3.5.10-1.el9.aarch64"
     },
     "os-prober": {
       "evra": "1.77-12.el9.aarch64"
@@ -1366,7 +1366,7 @@
       "evra": "4.0.0-5.el9.noarch"
     },
     "python3-cloud-what": {
-      "evra": "1.29.55-1.el9.aarch64"
+      "evra": "1.29.56-1.el9.aarch64"
     },
     "python3-dateutil": {
       "evra": "1:2.9.0.post0-1.el9.noarch"
@@ -1381,7 +1381,7 @@
       "evra": "1.5.0-7.el9.noarch"
     },
     "python3-dnf": {
-      "evra": "4.14.0-37.el9.noarch"
+      "evra": "4.14.0-38.el9.noarch"
     },
     "python3-dnf-plugin-versionlock": {
       "evra": "4.3.0-27.el9.noarch"
@@ -1459,7 +1459,7 @@
       "evra": "1.15.0-9.el9.noarch"
     },
     "python3-subscription-manager-rhsm": {
-      "evra": "1.29.55-1.el9.aarch64"
+      "evra": "1.29.56-1.el9.aarch64"
     },
     "python3-systemd": {
       "evra": "234-19.el9.aarch64"
@@ -1468,7 +1468,7 @@
       "evra": "1.26.5-8.el9.noarch"
     },
     "qemu-guest-agent": {
-      "evra": "17:10.1.0-26.el9.aarch64"
+      "evra": "17:10.1.0-28.el9.aarch64"
     },
     "quota": {
       "evra": "1:4.09-4.el9.aarch64"
@@ -1573,7 +1573,7 @@
       "evra": "1.7.4.1-10.el9.aarch64"
     },
     "sqlite-libs": {
-      "evra": "3.34.1-11.el9.aarch64"
+      "evra": "3.34.1-12.el9.aarch64"
     },
     "squashfs-tools": {
       "evra": "4.4-10.git1.el9.aarch64"
@@ -1621,7 +1621,7 @@
       "evra": "6.12-1.el9.aarch64"
     },
     "subscription-manager": {
-      "evra": "1.29.55-1.el9.aarch64"
+      "evra": "1.29.56-1.el9.aarch64"
     },
     "subscription-manager-rhsm-certificates": {
       "evra": "20220623-1.el9.noarch"
@@ -1715,6 +1715,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-07T00:00:00Z"
+    "generated": "2026-12-09T00:00:00Z"
   }
 }
