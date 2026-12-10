@@ -721,7 +721,7 @@
       "evra": "4.23.5-12.el9_8.ppc64le"
     },
     "libluksmeta": {
-      "evra": "10-1.el9.ppc64le"
+      "evra": "11-1.el9_8.1.ppc64le"
     },
     "libmaxminddb": {
       "evra": "1.5.2-4.el9.ppc64le"
@@ -946,7 +946,7 @@
       "evra": "5.4.4-4.el9.ppc64le"
     },
     "luksmeta": {
-      "evra": "10-1.el9.ppc64le"
+      "evra": "11-1.el9_8.1.ppc64le"
     },
     "lvm2": {
       "evra": "9:2.03.33-4.el9_8.1.ppc64le"
@@ -1703,6 +1703,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-09T00:00:00Z"
+    "generated": "2026-12-10T00:00:00Z"
   }
 }

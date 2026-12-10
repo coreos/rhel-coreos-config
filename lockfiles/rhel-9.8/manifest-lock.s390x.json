@@ -685,7 +685,7 @@
       "evra": "4.23.5-12.el9_8.s390x"
     },
     "libluksmeta": {
-      "evra": "10-1.el9.s390x"
+      "evra": "11-1.el9_8.1.s390x"
     },
     "libmaxminddb": {
       "evra": "1.5.2-4.el9.s390x"
@@ -904,7 +904,7 @@
       "evra": "5.4.4-4.el9.s390x"
     },
     "luksmeta": {
-      "evra": "10-1.el9.s390x"
+      "evra": "11-1.el9_8.1.s390x"
     },
     "lvm2": {
       "evra": "9:2.03.33-4.el9_8.1.s390x"
@@ -1649,6 +1649,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-09T00:00:00Z"
+    "generated": "2026-12-10T00:00:00Z"
   }
 }

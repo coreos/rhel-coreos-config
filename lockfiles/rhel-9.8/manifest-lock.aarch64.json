@@ -733,7 +733,7 @@
       "evra": "4.23.5-12.el9_8.aarch64"
     },
     "libluksmeta": {
-      "evra": "10-1.el9.aarch64"
+      "evra": "11-1.el9_8.1.aarch64"
     },
     "libmaxminddb": {
       "evra": "1.5.2-4.el9.aarch64"
@@ -952,7 +952,7 @@
       "evra": "5.4.4-4.el9.aarch64"
     },
     "luksmeta": {
-      "evra": "10-1.el9.aarch64"
+      "evra": "11-1.el9_8.1.aarch64"
     },
     "lvm2": {
       "evra": "9:2.03.33-4.el9_8.1.aarch64"
@@ -1706,6 +1706,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-09T00:00:00Z"
+    "generated": "2026-12-10T00:00:00Z"
   }
 }
