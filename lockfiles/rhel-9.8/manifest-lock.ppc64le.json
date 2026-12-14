@@ -1300,7 +1300,7 @@
       "evra": "1.7.3-10.el9.ppc64le"
     },
     "podman": {
-      "evra": "6:5.8.2-10.el9_8.ppc64le"
+      "evra": "6:5.8.2-11.el9_8.ppc64le"
     },
     "policycoreutils": {
       "evra": "3.6-5.el9.ppc64le"
@@ -1703,6 +1703,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-12T00:00:00Z"
+    "generated": "2026-12-14T00:00:00Z"
   }
 }
