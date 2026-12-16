@@ -262,7 +262,7 @@
       "evra": "4.20.0-29.el10.noarch"
     },
     "dnsmasq": {
-      "evra": "2.90-8.el10.s390x"
+      "evra": "2.90-9.el10.s390x"
     },
     "dosfstools": {
       "evra": "4.2-12.el10.s390x"
@@ -319,7 +319,7 @@
       "evra": "2.5.2-1.el10.noarch"
     },
     "flatpak-session-helper": {
-      "evra": "1.18.4-1.el10.s390x"
+      "evra": "1.18.6-1.el10.s390x"
     },
     "fstrm": {
       "evra": "0.6.1-12.el10.s390x"
@@ -352,19 +352,19 @@
       "evra": "2.52.0-1.el10.s390x"
     },
     "glib2": {
-      "evra": "2.80.4-22.el10.s390x"
+      "evra": "2.80.4-23.el10.s390x"
     },
     "glibc": {
-      "evra": "2.39-148.el10.s390x"
+      "evra": "2.39-153.el10.s390x"
     },
     "glibc-common": {
-      "evra": "2.39-148.el10.s390x"
+      "evra": "2.39-153.el10.s390x"
     },
     "glibc-gconv-extra": {
-      "evra": "2.39-148.el10.s390x"
+      "evra": "2.39-153.el10.s390x"
     },
     "glibc-minimal-langpack": {
-      "evra": "2.39-148.el10.s390x"
+      "evra": "2.39-153.el10.s390x"
     },
     "gmp": {
       "evra": "1:6.2.1-12.el10.s390x"
@@ -436,10 +436,10 @@
       "evra": "20240905-5.el10.s390x"
     },
     "iscsi-initiator-utils": {
-      "evra": "6.2.1.13-0.gita65ce4b.el10.s390x"
+      "evra": "6.2.1.13-1.gita65ce4b.el10.s390x"
     },
     "iscsi-initiator-utils-iscsiuio": {
-      "evra": "6.2.1.13-0.gita65ce4b.el10.s390x"
+      "evra": "6.2.1.13-1.gita65ce4b.el10.s390x"
     },
     "isns-utils-libs": {
       "evra": "0.103-2.el10.s390x"
@@ -457,7 +457,7 @@
       "evra": "0.18-3.el10.s390x"
     },
     "json-glib": {
-      "evra": "1.8.0-5.el10.s390x"
+      "evra": "1.8.0-6.el10.s390x"
     },
     "kbd": {
       "evra": "2.6.4-8.el10.s390x"
@@ -472,19 +472,19 @@
       "evra": "1.0.61-3.el10.s390x"
     },
     "kernel": {
-      "evra": "6.12.0-292.el10.s390x"
+      "evra": "6.12.0-295.el10.s390x"
     },
     "kernel-core": {
-      "evra": "6.12.0-292.el10.s390x"
+      "evra": "6.12.0-295.el10.s390x"
     },
     "kernel-modules": {
-      "evra": "6.12.0-292.el10.s390x"
+      "evra": "6.12.0-295.el10.s390x"
     },
     "kernel-modules-core": {
-      "evra": "6.12.0-292.el10.s390x"
+      "evra": "6.12.0-295.el10.s390x"
     },
     "kernel-modules-extra": {
-      "evra": "6.12.0-292.el10.s390x"
+      "evra": "6.12.0-295.el10.s390x"
     },
     "kexec-tools": {
       "evra": "2.0.32-3.el10.s390x"
@@ -934,7 +934,7 @@
       "evra": "1:2.8.3-10.el10.s390x"
     },
     "nftables": {
-      "evra": "1:1.1.7-1.el10.s390x"
+      "evra": "1:1.1.7-2.el10.s390x"
     },
     "nmap-ncat": {
       "evra": "4:7.92-5.el10.s390x"
@@ -946,25 +946,25 @@
       "evra": "1.6-21.el10.s390x"
     },
     "nspr": {
-      "evra": "4.39.0-7.el10.s390x"
+      "evra": "4.39.0-8.el10.s390x"
     },
     "nss": {
-      "evra": "3.124.0-7.el10.s390x"
+      "evra": "3.124.0-8.el10.s390x"
     },
     "nss-altfiles": {
       "evra": "2.23.0-6.el10.s390x"
     },
     "nss-softokn": {
-      "evra": "3.124.0-7.el10.s390x"
+      "evra": "3.124.0-8.el10.s390x"
     },
     "nss-softokn-freebl": {
-      "evra": "3.124.0-7.el10.s390x"
+      "evra": "3.124.0-8.el10.s390x"
     },
     "nss-sysinit": {
-      "evra": "3.124.0-7.el10.s390x"
+      "evra": "3.124.0-8.el10.s390x"
     },
     "nss-util": {
-      "evra": "3.124.0-7.el10.s390x"
+      "evra": "3.124.0-8.el10.s390x"
     },
     "nvidia-gpu-firmware": {
       "evra": "20260812-27.el10.noarch"
@@ -988,10 +988,10 @@
       "evra": "9.9p1-34.el10.s390x"
     },
     "openssl-fips-provider": {
-      "evra": "1:3.5.9-2.el10.s390x"
+      "evra": "1:3.5.10-1.el10.s390x"
     },
     "openssl-libs": {
-      "evra": "1:3.5.9-2.el10.s390x"
+      "evra": "1:3.5.10-1.el10.s390x"
     },
     "ostree": {
       "evra": "2026.7-2.el10.s390x"
@@ -1216,7 +1216,7 @@
       "evra": "2.1.0-3.el10.s390x"
     },
     "podman": {
-      "evra": "7:6.2.0-1.el10.s390x"
+      "evra": "7:6.2.0-2.el10.s390x"
     },
     "podman-sequoia": {
       "evra": "0.4.0~pqc.3-1.el10.s390x"
@@ -1234,7 +1234,7 @@
       "evra": "125-7.el10.s390x"
     },
     "popt": {
-      "evra": "1.19-9.el10.s390x"
+      "evra": "1.19-11.el10.s390x"
     },
     "procps-ng": {
       "evra": "4.0.4-13.el10.s390x"
@@ -1342,7 +1342,7 @@
       "evra": "2.32.4-1.el10.noarch"
     },
     "python3-rpm": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "python3-setools": {
       "evra": "4.7.1-1.1.el10.s390x"
@@ -1360,7 +1360,7 @@
       "evra": "235-11.el10.s390x"
     },
     "python3-urllib3": {
-      "evra": "1.26.19-4.el10.noarch"
+      "evra": "1.26.19-7.el10.noarch"
     },
     "qemu-guest-agent": {
       "evra": "18:11.1.0-4.el10.s390x"
@@ -1378,13 +1378,13 @@
       "evra": "1.2.9-2.el10.s390x"
     },
     "rpm": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-build-libs": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-libs": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-ostree": {
       "evra": "2026.3-2.el10.s390x"
@@ -1393,19 +1393,19 @@
       "evra": "2026.3-2.el10.s390x"
     },
     "rpm-plugin-audit": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-plugin-selinux": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-plugin-syslog": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rpm-sequoia": {
       "evra": "1.10.2.3-1.el10.s390x"
     },
     "rpm-sign-libs": {
-      "evra": "4.19.1.1-30.el10.s390x"
+      "evra": "4.19.1.1-31.el10.s390x"
     },
     "rsync": {
       "evra": "3.5.0-4.el10.s390x"
@@ -1435,10 +1435,10 @@
       "evra": "4.9-5.el10.s390x"
     },
     "selinux-policy": {
-      "evra": "42.1.29-1.el10.noarch"
+      "evra": "42.1.30-1.el10.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "42.1.29-1.el10.noarch"
+      "evra": "42.1.30-1.el10.noarch"
     },
     "sequoia-sq": {
       "evra": "1.4.0.2-3.el10.s390x"
@@ -1453,16 +1453,16 @@
       "evra": "1.48-11.el10.s390x"
     },
     "shadow-utils": {
-      "evra": "2:4.15.0-13.el10.s390x"
+      "evra": "2:4.19.4-1.el10.s390x"
     },
     "shadow-utils-subid": {
-      "evra": "2:4.15.0-13.el10.s390x"
+      "evra": "2:4.19.4-1.el10.s390x"
     },
     "shared-mime-info": {
       "evra": "2.3-8.el10.s390x"
     },
     "skopeo": {
-      "evra": "3:1.25.2-2.el10.s390x"
+      "evra": "3:1.25.2-3.el10.s390x"
     },
     "slang": {
       "evra": "2.3.3-8.el10.s390x"
@@ -1552,7 +1552,7 @@
       "evra": "3.3a-14.20230918gitb202a2f.el10.s390x"
     },
     "toolbox": {
-      "evra": "0.3-3.el10.s390x"
+      "evra": "0.4-1.el10.s390x"
     },
     "tpm2-tools": {
       "evra": "5.7-6.el10.s390x"
@@ -1616,6 +1616,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-14T00:00:00Z"
+    "generated": "2026-12-16T00:00:00Z"
   }
 }
