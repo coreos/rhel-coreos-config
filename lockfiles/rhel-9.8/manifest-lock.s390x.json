@@ -964,25 +964,25 @@
       "evra": "1.6-8.el9.s390x"
     },
     "nspr": {
-      "evra": "4.39.0-5.el9_6.s390x"
+      "evra": "4.39.0-7.el9_8.s390x"
     },
     "nss": {
-      "evra": "3.124.0-5.el9_6.s390x"
+      "evra": "3.124.0-7.el9_8.s390x"
     },
     "nss-altfiles": {
       "evra": "2.18.1-20.el9.s390x"
     },
     "nss-softokn": {
-      "evra": "3.124.0-5.el9_6.s390x"
+      "evra": "3.124.0-7.el9_8.s390x"
     },
     "nss-softokn-freebl": {
-      "evra": "3.124.0-5.el9_6.s390x"
+      "evra": "3.124.0-7.el9_8.s390x"
     },
     "nss-sysinit": {
-      "evra": "3.124.0-5.el9_6.s390x"
+      "evra": "3.124.0-7.el9_8.s390x"
     },
     "nss-util": {
-      "evra": "3.124.0-5.el9_6.s390x"
+      "evra": "3.124.0-7.el9_8.s390x"
     },
     "nvme-cli": {
       "evra": "2.16-1.el9.s390x"
@@ -1504,7 +1504,7 @@
       "evra": "1.7.4.1-8.el9.s390x"
     },
     "sqlite-libs": {
-      "evra": "3.34.1-11.el9_8.s390x"
+      "evra": "3.34.1-12.el9_8.s390x"
     },
     "squashfs-tools": {
       "evra": "4.4-10.git1.el9.s390x"
@@ -1649,6 +1649,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-16T00:00:00Z"
+    "generated": "2026-12-17T00:00:00Z"
   }
 }
