@@ -58,3 +58,11 @@
 
 - pattern: "*rootfs-free-space"
   tracker: https://github.com/coreos/rhel-coreos-config/issues/399
+
+- pattern: ext.config.shared.multipath.custom-partition
+  tracker: https://github.com/coreos/rhel-coreos-config/issues/435
+  warn: true
+  snooze: 2027-01-31
+  streams:
+    - c10s
+    - c9s
