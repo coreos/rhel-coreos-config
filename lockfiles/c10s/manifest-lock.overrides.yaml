@@ -1,0 +1,31 @@
+# This lockfile should be used to pin to a package version (`type: pin`) or to
+# fast-track packages ahead of Bodhi (`type: fast-track`). Fast-tracked
+# packages will automatically be removed once they are in the stable repos.
+#
+# IMPORTANT: YAML comments *will not* be preserved. All `pin` overrides *must*
+# include a URL in the `metadata.reason` key. Overrides of type `fast-track`
+# *should* include a Bodhi update URL in the `metadata.bodhi` key and a URL
+# in the `metadata.reason` key, though it's acceptable to omit a `reason`
+# for FCOS-specific packages (ignition, afterburn, etc.).
+
+packages:
+  shadow-utils:
+    evr: 2:4.15.0-13.el10
+    metadata:
+      reason: https://github.com/coreos/rhel-coreos-config/issues/433
+      type: pin
+  shadow-utils-subid:
+    evr: 2:4.15.0-13.el10
+    metadata:
+      reason: https://github.com/coreos/rhel-coreos-config/issues/433
+      type: pin
+  podman:
+    evr: 7:6.2.0-1.el10
+    metadata:
+      reason: https://github.com/coreos/rhel-coreos-config/issues/433
+      type: pin
+  skopeo:
+    evr: 3:1.25.2-2.el10
+    metadata:
+      reason: https://github.com/coreos/rhel-coreos-config/issues/433
+      type: pin
