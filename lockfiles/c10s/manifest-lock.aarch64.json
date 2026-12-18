@@ -1096,7 +1096,7 @@
       "evra": "2.1.0-3.el10.aarch64"
     },
     "podman": {
-      "evra": "7:6.2.0-2.el10.aarch64"
+      "evra": "7:6.2.0-1.el10.aarch64"
     },
     "podman-sequoia": {
       "evra": "0.4.0~pqc.3-1.el10.aarch64"
@@ -1327,10 +1327,10 @@
       "evra": "1.48-11.el10.aarch64"
     },
     "shadow-utils": {
-      "evra": "2:4.19.4-1.el10.aarch64"
+      "evra": "2:4.15.0-13.el10.aarch64"
     },
     "shadow-utils-subid": {
-      "evra": "2:4.19.4-1.el10.aarch64"
+      "evra": "2:4.15.0-13.el10.aarch64"
     },
     "shared-mime-info": {
       "evra": "2.3-8.el10.aarch64"
@@ -1339,7 +1339,7 @@
       "evra": "16.1-1.el10.aarch64"
     },
     "skopeo": {
-      "evra": "3:1.25.2-3.el10.aarch64"
+      "evra": "3:1.25.2-2.el10.aarch64"
     },
     "slang": {
       "evra": "2.3.3-8.el10.aarch64"
@@ -1490,6 +1490,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-16T00:00:00Z"
+    "generated": "2026-12-18T00:00:00Z"
   }
 }
