@@ -1,11 +1,11 @@
 apiVersion: tekton.dev/v1
 kind: PipelineRun
 metadata:
-  name: rhel-coreos-10-2-ocp4nv-on-pull-request
+  name: rhel-coreos-10-4-ocp4nv-on-pull-request
   namespace: coreos-tenant
   labels:
-    appstudio.openshift.io/application: rhel-coreos-10-2-ocp4nv
-    appstudio.openshift.io/component: rhel-coreos-10-2-ocp4nv
+    appstudio.openshift.io/application: rhel-coreos-10-4-ocp4nv
+    appstudio.openshift.io/component: rhel-coreos-10-4-ocp4nv
     pipelines.appstudio.openshift.io/type: build
   annotations:
     build.appstudio.openshift.io/repo: https://github.com/coreos/rhel-coreos-config?rev={{revision}}
@@ -14,12 +14,13 @@ metadata:
     build.appstudio.redhat.com/pull_request_number: '{{pull_request_number}}'
     build.appstudio.redhat.com/target_branch: '{{target_branch}}'
     pipelinesascode.tekton.dev/max-keep-runs: "3"
+    # Pipeline definition is updated but not triggered as we first need to have a RHCOS 10.4 build
     pipelinesascode.tekton.dev/on-cel-expression: >-
       event == "pull_request" && target_branch == "main" && (
-        ".tekton/rhel-coreos-10-2-ocp4nv-on-pull-request.yaml".pathChanged() ||
+        ".tekton/rhel-coreos-10-4-ocp4nv-on-pull-request.yaml".pathChanged() ||
         "fedora-coreos-config/versionary".pathChanged() ||
         "off-layering/nvidia/**".pathChanged()
-      )
+      ) && true==false
   creationTimestamp: null
 spec:
   params:
@@ -28,7 +29,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/coreos-tenant/rhel-coreos-10-2-ocp4nv:on-pr-{{revision}}
+    value: quay.io/redhat-user-workloads/coreos-tenant/rhel-coreos-10-4-ocp4nv:on-pr-{{revision}}
   - name: dockerfile
     # FIXME: use the value below once we move the container build to Konflux
     #value: Containerfile
@@ -40,7 +41,7 @@ spec:
   - name: privileged-nested
     value: true
   - name: build-args-file
-    value: off-layering/nvidia/build-args-rhel-10.2.conf
+    value: off-layering/nvidia/build-args-rhel-10.4.conf
   - name: workingdir-mount
     value: /run/src
   - name: build-platforms
@@ -82,4 +83,4 @@ spec:
       value: pipeline
     resolver: bundles
   taskRunTemplate:
-    serviceAccountName: build-pipeline-rhel-coreos-10-2-ocp4nv
+    serviceAccountName: build-pipeline-rhel-coreos-10-4-ocp4nv
