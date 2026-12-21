@@ -24,6 +24,10 @@ conditional-include:
   - if: osversion == "rhel-10.2"
     include:
       - manifest-el10-shared.yaml
+  - if: osversion == "rhel-10.2"
+    include:
+      ostree-layers:
+        - overlay.d/16-rhcos-toolbox
 
 documentation: false
 
