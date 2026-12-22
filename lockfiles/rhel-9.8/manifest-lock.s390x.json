@@ -478,19 +478,19 @@
       "evra": "2.4.0-12.el9_8.noarch"
     },
     "kernel": {
-      "evra": "5.14.0-687.77.1.el9_8.s390x"
+      "evra": "5.14.0-687.78.1.el9_8.s390x"
     },
     "kernel-core": {
-      "evra": "5.14.0-687.77.1.el9_8.s390x"
+      "evra": "5.14.0-687.78.1.el9_8.s390x"
     },
     "kernel-modules": {
-      "evra": "5.14.0-687.77.1.el9_8.s390x"
+      "evra": "5.14.0-687.78.1.el9_8.s390x"
     },
     "kernel-modules-core": {
-      "evra": "5.14.0-687.77.1.el9_8.s390x"
+      "evra": "5.14.0-687.78.1.el9_8.s390x"
     },
     "kernel-modules-extra": {
-      "evra": "5.14.0-687.77.1.el9_8.s390x"
+      "evra": "5.14.0-687.78.1.el9_8.s390x"
     },
     "kexec-tools": {
       "evra": "2.0.29-17.el9.s390x"
@@ -814,7 +814,7 @@
       "evra": "11.5.0-15.el9_8.s390x"
     },
     "libtalloc": {
-      "evra": "2.4.3-1.el9.s390x"
+      "evra": "2.4.3-1.el9_8.1.s390x"
     },
     "libtasn1": {
       "evra": "4.16.0-10.el9_8.s390x"
@@ -964,25 +964,25 @@
       "evra": "1.6-8.el9.s390x"
     },
     "nspr": {
-      "evra": "4.39.0-7.el9_8.s390x"
+      "evra": "4.39.0-8.el9_8.s390x"
     },
     "nss": {
-      "evra": "3.124.0-7.el9_8.s390x"
+      "evra": "3.124.0-8.el9_8.s390x"
     },
     "nss-altfiles": {
       "evra": "2.18.1-20.el9.s390x"
     },
     "nss-softokn": {
-      "evra": "3.124.0-7.el9_8.s390x"
+      "evra": "3.124.0-8.el9_8.s390x"
     },
     "nss-softokn-freebl": {
-      "evra": "3.124.0-7.el9_8.s390x"
+      "evra": "3.124.0-8.el9_8.s390x"
     },
     "nss-sysinit": {
-      "evra": "3.124.0-7.el9_8.s390x"
+      "evra": "3.124.0-8.el9_8.s390x"
     },
     "nss-util": {
-      "evra": "3.124.0-7.el9_8.s390x"
+      "evra": "3.124.0-8.el9_8.s390x"
     },
     "nvme-cli": {
       "evra": "2.16-1.el9.s390x"

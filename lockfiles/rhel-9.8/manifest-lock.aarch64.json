@@ -523,19 +523,19 @@
       "evra": "2.4.0-12.el9_8.noarch"
     },
     "kernel": {
-      "evra": "5.14.0-687.77.1.el9_8.aarch64"
+      "evra": "5.14.0-687.78.1.el9_8.aarch64"
     },
     "kernel-core": {
-      "evra": "5.14.0-687.77.1.el9_8.aarch64"
+      "evra": "5.14.0-687.78.1.el9_8.aarch64"
     },
     "kernel-modules": {
-      "evra": "5.14.0-687.77.1.el9_8.aarch64"
+      "evra": "5.14.0-687.78.1.el9_8.aarch64"
     },
     "kernel-modules-core": {
-      "evra": "5.14.0-687.77.1.el9_8.aarch64"
+      "evra": "5.14.0-687.78.1.el9_8.aarch64"
     },
     "kernel-modules-extra": {
-      "evra": "5.14.0-687.77.1.el9_8.aarch64"
+      "evra": "5.14.0-687.78.1.el9_8.aarch64"
     },
     "kexec-tools": {
       "evra": "2.0.29-17.el9.aarch64"
@@ -862,7 +862,7 @@
       "evra": "11.5.0-15.el9_8.aarch64"
     },
     "libtalloc": {
-      "evra": "2.4.3-1.el9.aarch64"
+      "evra": "2.4.3-1.el9_8.1.aarch64"
     },
     "libtasn1": {
       "evra": "4.16.0-10.el9_8.aarch64"
@@ -1018,25 +1018,25 @@
       "evra": "1.6-8.el9.aarch64"
     },
     "nspr": {
-      "evra": "4.39.0-7.el9_8.aarch64"
+      "evra": "4.39.0-8.el9_8.aarch64"
     },
     "nss": {
-      "evra": "3.124.0-7.el9_8.aarch64"
+      "evra": "3.124.0-8.el9_8.aarch64"
     },
     "nss-altfiles": {
       "evra": "2.18.1-20.el9.aarch64"
     },
     "nss-softokn": {
-      "evra": "3.124.0-7.el9_8.aarch64"
+      "evra": "3.124.0-8.el9_8.aarch64"
     },
     "nss-softokn-freebl": {
-      "evra": "3.124.0-7.el9_8.aarch64"
+      "evra": "3.124.0-8.el9_8.aarch64"
     },
     "nss-sysinit": {
-      "evra": "3.124.0-7.el9_8.aarch64"
+      "evra": "3.124.0-8.el9_8.aarch64"
     },
     "nss-util": {
-      "evra": "3.124.0-7.el9_8.aarch64"
+      "evra": "3.124.0-8.el9_8.aarch64"
     },
     "numactl": {
       "evra": "2.0.19-3.el9.aarch64"
