@@ -211,16 +211,16 @@
       "evra": "2.1.27-22.el9.ppc64le"
     },
     "dbus": {
-      "evra": "1:1.12.20-8.el9.ppc64le"
+      "evra": "1:1.12.20-8.el9_8.1.ppc64le"
     },
     "dbus-broker": {
       "evra": "28-9.el9_8.ppc64le"
     },
     "dbus-common": {
-      "evra": "1:1.12.20-8.el9.noarch"
+      "evra": "1:1.12.20-8.el9_8.1.noarch"
     },
     "dbus-libs": {
-      "evra": "1:1.12.20-8.el9.ppc64le"
+      "evra": "1:1.12.20-8.el9_8.1.ppc64le"
     },
     "device-mapper": {
       "evra": "9:1.02.207-4.el9_8.1.ppc64le"
@@ -1703,6 +1703,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-22T00:00:00Z"
+    "generated": "2026-12-23T00:00:00Z"
   }
 }
