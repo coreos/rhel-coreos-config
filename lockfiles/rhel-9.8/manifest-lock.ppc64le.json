@@ -1618,22 +1618,22 @@
       "evra": "1.9.17p2-3.el9_8.3.ppc64le"
     },
     "systemd": {
-      "evra": "252-67.el9_8.7.ppc64le"
+      "evra": "252-67.el9_8.10.ppc64le"
     },
     "systemd-journal-remote": {
-      "evra": "252-67.el9_8.7.ppc64le"
+      "evra": "252-67.el9_8.10.ppc64le"
     },
     "systemd-libs": {
-      "evra": "252-67.el9_8.7.ppc64le"
+      "evra": "252-67.el9_8.10.ppc64le"
     },
     "systemd-pam": {
-      "evra": "252-67.el9_8.7.ppc64le"
+      "evra": "252-67.el9_8.10.ppc64le"
     },
     "systemd-rpm-macros": {
-      "evra": "252-67.el9_8.7.noarch"
+      "evra": "252-67.el9_8.10.noarch"
     },
     "systemd-udev": {
-      "evra": "252-67.el9_8.7.ppc64le"
+      "evra": "252-67.el9_8.10.ppc64le"
     },
     "tar": {
       "evra": "2:1.34-13.el9_8.ppc64le"
@@ -1703,6 +1703,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-23T00:00:00Z"
+    "generated": "2026-12-24T00:00:00Z"
   }
 }

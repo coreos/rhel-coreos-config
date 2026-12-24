@@ -1561,22 +1561,22 @@
       "evra": "1.9.17p2-3.el9_8.3.s390x"
     },
     "systemd": {
-      "evra": "252-67.el9_8.7.s390x"
+      "evra": "252-67.el9_8.10.s390x"
     },
     "systemd-journal-remote": {
-      "evra": "252-67.el9_8.7.s390x"
+      "evra": "252-67.el9_8.10.s390x"
     },
     "systemd-libs": {
-      "evra": "252-67.el9_8.7.s390x"
+      "evra": "252-67.el9_8.10.s390x"
     },
     "systemd-pam": {
-      "evra": "252-67.el9_8.7.s390x"
+      "evra": "252-67.el9_8.10.s390x"
     },
     "systemd-rpm-macros": {
-      "evra": "252-67.el9_8.7.noarch"
+      "evra": "252-67.el9_8.10.noarch"
     },
     "systemd-udev": {
-      "evra": "252-67.el9_8.7.s390x"
+      "evra": "252-67.el9_8.10.s390x"
     },
     "tar": {
       "evra": "2:1.34-13.el9_8.s390x"
@@ -1649,6 +1649,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-23T00:00:00Z"
+    "generated": "2026-12-24T00:00:00Z"
   }
 }
