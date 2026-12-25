@@ -1,4 +1,4 @@
-# Manifest for RHCOS based on RHEL 9.8
+# Manifest for RHCOS based on RHEL 10.4
 
 metadata:
   # tell `cosa build` to default to buildah path
@@ -9,9 +9,9 @@ include:
   - common.yaml
 
 repos:
-  - rhel-9.8-baseos
-  - rhel-9.8-appstream
-  - rhel-9.8-early-kernel
+  - rhel-10.4-baseos
+  - rhel-10.4-appstream
+  - rhel-10.4-early-kernel
 
 # Packages that are only in RHCOS and not in SCOS or that have special
 # constraints that do not apply to SCOS

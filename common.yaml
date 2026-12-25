@@ -21,14 +21,14 @@ conditional-include:
   - if: osversion == "centos-9"
     include:
       - manifest-el9-shared.yaml
-  - if: osversion == "rhel-9.8"
+  - if: osversion == "rhel-9.10"
     include:
       - manifest-el9-shared.yaml
   # Configuration specific to el10
   - if: osversion == "centos-10"
     include:
       - manifest-el10-shared.yaml
-  - if: osversion == "rhel-10.2"
+  - if: osversion == "rhel-10.4"
     include:
       - manifest-el10-shared.yaml
 
