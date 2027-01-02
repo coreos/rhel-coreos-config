@@ -252,7 +252,7 @@ main() {
             ;;
         # this is called by cosa's CI
         "rhcos-9-build-test"|"rhcos-cosa-prow-pr-ci"|"rhcos-9-build-test-metal")
-            run_build_test "rhel-9.8"
+            run_build_test "rhel-9.10"
             ;;
         "scos-9-build-test"|"scos-9-build-test-metal")
             run_build_test "c9s"
@@ -261,7 +261,7 @@ main() {
             run_build_test "c10s"
             ;;
         "rhcos-10-build-test"|"rhcos-10-build-test-metal")
-            run_build_test "rhel-10.2"
+            run_build_test "rhel-10.4"
             ;;
         # Keep standalone qemu jobs green while the same coverage is
         # provided by the corresponding metal jobs.
